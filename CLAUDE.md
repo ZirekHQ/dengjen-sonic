@@ -1,5 +1,7 @@
 This file lives only on `develop` (this fork's default branch) — never on the topic branches used as upstream PR heads, so it doesn't show up in upstream PR diffs. See "Branch layout" below before cutting a new branch.
 
+@AGENTS.md
+
 # Sonic
 
 C89 library for changing speech speed/pitch/rate without artifacts, via a Hann-windowed sinc-FIR interpolator. This fork (`ZirekHQ/waywardgeek-sonic`) tracks `waywardgeek/sonic`, the canonical upstream.
